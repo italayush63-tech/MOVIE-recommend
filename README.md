@@ -44,8 +44,4 @@ uvicorn main:app --reload   # terminal 1
 streamlit run app.py        # terminal 2
 ```
 
-## Credits
 
-The application code is adapted from a YouTube tutorial's repository: ORIGINAL_REPO_LINK.
-
-This product uses the TMDB API but is not endorsed or certified by TMDB.
