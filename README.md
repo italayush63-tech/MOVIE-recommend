@@ -3,11 +3,12 @@
 Search for a movie and get similar ones, with posters and details.
 
 **Live app:** https://movie-recommenderrrr.streamlit.app/
+
 **API docs:** https://movie-recommend-e2xo.onrender.com/docs
 
 > The free API server sleeps when idle, so the first load can take about a minute.
 
-![App screenshot](Screenshot%2026-12-23%20054335.png)
+![App screenshot](Screenshot.png)
 
 
 ## Features
