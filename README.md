@@ -7,7 +7,8 @@ Search for a movie and get similar ones, with posters and details.
 
 > The free API server sleeps when idle, so the first load can take about a minute.
 
-![App screenshot](screenshot.png)
+![App screenshot](Screenshot%2026-12-23%20054335.png)
+
 
 ## Features
 
